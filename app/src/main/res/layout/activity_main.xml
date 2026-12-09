@@ -11,8 +11,15 @@
 
     <campalans.m8.customview2025.EmailValidatorView
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
+        android:layout_height="40dp"
         app:textError="Email Incorrecte"
         app:underlineErrorColor="@color/red"
         app:underlineSuccessColor="@color/green" />
+
+    <campalans.m8.customview2025.DniValidatorView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:DnitextError="Email Incorrecte"
+        app:DniunderlineErrorColor="@color/red"
+        app:DniunderlineSuccessColor="@color/blue" />
 </LinearLayout>

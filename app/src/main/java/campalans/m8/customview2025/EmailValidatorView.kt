@@ -52,6 +52,7 @@ class EmailValidatorView(context: Context, attrs: AttributeSet) : RelativeLayout
         val matcher = pattern.matcher(s.toString())
         val valid = matcher.matches()
         if (valid) {
+
             tvErrorCode.visibility = View.INVISIBLE
             etMail.background.setColorFilter(successColor, PorterDuff.Mode.SRC_IN)
         } else {

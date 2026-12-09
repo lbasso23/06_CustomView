@@ -5,4 +5,10 @@
         <attr name="underlineSuccessColor" format="color"/>
         <attr name="textError" format="string"/>
     </declare-styleable>
+
+    <declare-styleable name="DniValidator">
+        <attr name="DniunderlineErrorColor" format="color"/>
+        <attr name="DniunderlineSuccessColor" format="color"/>
+        <attr name="DnitextError" format="string"/>
+    </declare-styleable>
 </resources>
