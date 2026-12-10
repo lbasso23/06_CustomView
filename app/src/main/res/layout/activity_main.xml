@@ -19,7 +19,7 @@
     <campalans.m8.customview2025.DniValidatorView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        app:DnitextError="Email Incorrecte"
+        app:DnitextError="Dni Incorrecte"
         app:DniunderlineErrorColor="@color/red"
         app:DniunderlineSuccessColor="@color/blue" />
 </LinearLayout>
